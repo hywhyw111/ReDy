@@ -10,12 +10,12 @@
 
 ---
 
-## News
-- **[2026.12.1]** Our paper **ReDy** has been accepted to **AAAI 2027**!
+## 📢 News
+- 🎉 **[2026.12.1]** Our paper **ReDy** has been accepted to **AAAI 2027**!
 
 ---
 
-## Overview
+## 💡 Overview
 
 Recurrent event-based object detectors aggregate asynchronous event streams into high-rate temporal windows and apply the full perception backbone uniformly at every window. We observe that recurrent representations evolve along **locally predictable cross-window trajectories** for most windows (over 93% of windows on 1Mpx exhibit trajectory residuals below 3%), while directly skipping windows and freezing recurrent states causes severe accuracy degradation.
 
@@ -25,7 +25,7 @@ Recurrent event-based object detectors aggregate asynchronous event streams into
 
 ---
 
-## Main Results
+## 📊 Main Results
 
 ### Gen1 & 1Mpx
 
@@ -213,7 +213,7 @@ Recurrent event-based object detectors aggregate asynchronous event streams into
 
 ---
 
-## Repository Structure
+## 📂 Repository Structure
 
 ```text
 ReDy/
@@ -243,7 +243,7 @@ ReDy/
 
 ---
 
-## Installation
+## ⚙️ Installation
 
 ### 1. Create Environment
 
@@ -276,7 +276,7 @@ Follow the standard [RVT](https://github.com/uzh-rpg/RVT) preprocessing pipeline
 
 ---
 
-## Quick Start (ReDy<sup>RVT</sup>)
+## 🚀 Quick Start (ReDy<sup>RVT</sup>)
 
 > **Note on Weights:** Pretrained model weights are not hosted in this repository. Please obtain or train the full backbone detector checkpoint first (using `train.py` or the official [RVT](https://github.com/uzh-rpg/RVT) release), then distill the lightweight backbone with the two-stage pipeline below.
 
@@ -408,7 +408,7 @@ python scripts/benchmark_efficiency.py \
 
 ---
 
-## Motivating & Diagnostic Analyses
+## 🔬 Motivating & Diagnostic Analyses
 
 ```bash
 # 1. Trajectory residual distribution of full backbone
@@ -436,6 +436,6 @@ python scripts/analysis/proxy_fidelity.py \
 
 ---
 
-## Acknowledgements
+## 🙏 Acknowledgements
 
 This codebase builds upon [RVT](https://github.com/uzh-rpg/RVT) for the base recurrent vision transformer architecture, event representation loading, and Prophesee evaluation protocol. We also thank the authors of [SAST](https://github.com/Peterande/SAST), [SMamba](https://github.com/YangNan-1/SMamba), and [EvRT-DETR](https://github.com/dmitry-torbunov/EvRT-DETR) for making their codebases publicly available.
