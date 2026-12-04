@@ -71,31 +71,31 @@ Recurrent event-based object detectors aggregate asynchronous event streams into
       <td align="left"><b>ReDy<sup>RVT</sup>-20%</b></td>
       <td align="center">18.9</td>
       <td align="center"><b>47.0</b><sub>±0.1</sub></td>
-      <td align="center"><b>2.1</b> <sub>(↓40%)</sub></td>
-      <td align="center"><b>8.5</b><sub>±0.1</sub> <sub>(↓32%)</sub></td>
+      <td align="center"><b>2.1</b></td>
+      <td align="center"><b>8.5</b><sub>±0.1</sub></td>
       <td align="center"><b>47.2</b><sub>±0.2</sub></td>
-      <td align="center"><b>6.1</b> <sub>(↓41%)</sub></td>
-      <td align="center"><b>9.6</b><sub>±0.2</sub> <sub>(↓35%)</sub></td>
+      <td align="center"><b>6.1</b></td>
+      <td align="center"><b>9.6</b><sub>±0.2</sub></td>
     </tr>
     <tr>
       <td align="left"><b>ReDy<sup>RVT</sup>-33%</b></td>
       <td align="center">18.9</td>
       <td align="center">47.1<sub>±0.2</sub></td>
-      <td align="center">2.5 <sub>(↓29%)</sub></td>
-      <td align="center">9.5<sub>±0.1</sub> <sub>(↓24%)</sub></td>
+      <td align="center">2.5</td>
+      <td align="center">9.5<sub>±0.1</sub></td>
       <td align="center">47.3<sub>±0.2</sub></td>
-      <td align="center">7.5 <sub>(↓27%)</sub></td>
-      <td align="center">10.9<sub>±0.2</sub> <sub>(↓26%)</sub></td>
+      <td align="center">7.5</td>
+      <td align="center">10.9<sub>±0.2</sub></td>
     </tr>
     <tr>
       <td align="left"><b>ReDy<sup>RVT</sup>-50%</b></td>
       <td align="center">18.9</td>
       <td align="center">47.4<sub>±0.2</sub></td>
-      <td align="center">3.1 <sub>(↓11%)</sub></td>
-      <td align="center">10.1<sub>±0.1</sub> <sub>(↓19%)</sub></td>
+      <td align="center">3.1</td>
+      <td align="center">10.1<sub>±0.1</sub></td>
       <td align="center">47.6<sub>±0.2</sub></td>
-      <td align="center">9.2 <sub>(↓11%)</sub></td>
-      <td align="center">11.8<sub>±0.1</sub> <sub>(↓20%)</sub></td>
+      <td align="center">9.2</td>
+      <td align="center">11.8<sub>±0.1</sub></td>
     </tr>
     <tr>
       <td align="left">SAST-CB</td>
@@ -111,11 +111,11 @@ Recurrent event-based object detectors aggregate asynchronous event streams into
       <td align="left"><b>ReDy<sup>SAST-CB</sup>-20%</b></td>
       <td align="center">19.3</td>
       <td align="center"><b>48.0</b><sub>±0.3</sub></td>
-      <td align="center"><b>1.9</b> <sub>(↓21%)</sub></td>
-      <td align="center"><b>12.8</b><sub>±0.3</sub> <sub>(↓52%)</sub></td>
+      <td align="center"><b>1.9</b></td>
+      <td align="center"><b>12.8</b><sub>±0.3</sub></td>
       <td align="center"><b>48.4</b><sub>±0.1</sub></td>
-      <td align="center"><b>5.4</b> <sub>(↓16%)</sub></td>
-      <td align="center"><b>14.3</b><sub>±0.2</sub> <sub>(↓50%)</sub></td>
+      <td align="center"><b>5.4</b></td>
+      <td align="center"><b>14.3</b><sub>±0.2</sub></td>
     </tr>
     <tr>
       <td align="left">SMamba</td>
@@ -131,11 +131,11 @@ Recurrent event-based object detectors aggregate asynchronous event streams into
       <td align="left"><b>ReDy<sup>SMamba</sup>-20%</b></td>
       <td align="center">17.1</td>
       <td align="center"><b>50.2</b><sub>±0.3</sub></td>
-      <td align="center"><b>1.9</b> <sub>(↓21%)</sub></td>
-      <td align="center"><b>18.7</b><sub>±0.2</sub> <sub>(↓55%)</sub></td>
+      <td align="center"><b>1.9</b></td>
+      <td align="center"><b>18.7</b><sub>±0.2</sub></td>
       <td align="center"><b>49.1</b><sub>±0.3</sub></td>
-      <td align="center"><b>5.6</b> <sub>(↓24%)</sub></td>
-      <td align="center"><b>19.3</b><sub>±0.2</sub> <sub>(↓57%)</sub></td>
+      <td align="center"><b>5.6</b></td>
+      <td align="center"><b>19.3</b><sub>±0.2</sub></td>
     </tr>
     <tr>
       <td align="left">EvRT-DETR-T</td>
@@ -151,11 +151,11 @@ Recurrent event-based object detectors aggregate asynchronous event streams into
       <td align="left"><b>ReDy<sup>EvRT-DETR</sup>-20%</b></td>
       <td align="center">37.4</td>
       <td align="center"><b>51.3</b><sub>±0.2</sub></td>
-      <td align="center"><b>5.1</b> <sub>(↓66%)</sub></td>
-      <td align="center"><b>9.6</b><sub>±0.3</sub> <sub>(↓30%)</sub></td>
+      <td align="center"><b>5.1</b></td>
+      <td align="center"><b>9.6</b><sub>±0.3</sub></td>
       <td align="center"><b>49.3</b><sub>±0.3</sub></td>
-      <td align="center"><b>14.8</b> <sub>(↓66%)</sub></td>
-      <td align="center"><b>12.1</b><sub>±0.2</sub> <sub>(↓28%)</sub></td>
+      <td align="center"><b>14.8</b></td>
+      <td align="center"><b>12.1</b><sub>±0.2</sub></td>
     </tr>
   </tbody>
 </table>
@@ -181,8 +181,8 @@ Recurrent event-based object detectors aggregate asynchronous event streams into
     <tr>
       <td align="left"><b>ReDy<sup>RVT</sup></b></td>
       <td align="center"><b>29.4</b><sub>±0.1</sub></td>
-      <td align="center"><b>6.2</b> <sub>(↓40%)</sub></td>
-      <td align="center"><b>9.4</b><sub>±0.2</sub> <sub>(↓28%)</sub></td>
+      <td align="center"><b>6.2</b></td>
+      <td align="center"><b>9.4</b><sub>±0.2</sub></td>
     </tr>
     <tr>
       <td align="left">SAST-CB</td>
@@ -193,8 +193,8 @@ Recurrent event-based object detectors aggregate asynchronous event streams into
     <tr>
       <td align="left"><b>ReDy<sup>SAST</sup></b></td>
       <td align="center"><b>29.7</b><sub>±0.2</sub></td>
-      <td align="center"><b>5.3</b> <sub>(↓15%)</sub></td>
-      <td align="center"><b>15.6</b><sub>±0.3</sub> <sub>(↓46%)</sub></td>
+      <td align="center"><b>5.3</b></td>
+      <td align="center"><b>15.6</b><sub>±0.3</sub></td>
     </tr>
     <tr>
       <td align="left">SMamba</td>
@@ -205,8 +205,8 @@ Recurrent event-based object detectors aggregate asynchronous event streams into
     <tr>
       <td align="left"><b>ReDy<sup>SMamba</sup></b></td>
       <td align="center"><b>32.4</b><sub>±0.2</sub></td>
-      <td align="center"><b>5.4</b> <sub>(↓18%)</sub></td>
-      <td align="center"><b>15.7</b><sub>±0.2</sub> <sub>(↓51%)</sub></td>
+      <td align="center"><b>5.4</b></td>
+      <td align="center"><b>15.7</b><sub>±0.2</sub></td>
     </tr>
   </tbody>
 </table>
