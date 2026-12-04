@@ -1,0 +1,43 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+
+# Environments
+.venv/
+venv/
+env/
+
+# Experiment outputs, logs, and checkpoints (weights are not tracked)
+outputs/
+checkpoints/
+weights/
+wandb/
+logs/
+*.pt
+*.pth
+*.ckpt
+*.bin
+*.safetensors
+*.onnx
+
+# Datasets and caches
+data/gen1/
+data/gen4/
+data/1mpx/
+data/etram/
+*.h5
+*.hdf5
+*.npz
+*.npy
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
