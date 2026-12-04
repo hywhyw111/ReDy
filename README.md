@@ -27,29 +27,189 @@ Recurrent event-based object detectors aggregate asynchronous event streams into
 
 ## Main Results
 
-### Gen1 and 1Mpx Benchmarks (Table 1)
+### Gen1 & 1Mpx
 
-| Method | Backbone | Params (M) | Gen1 mAP (%) | Gen1 FLOPs (G) | Gen1 Latency (ms) | 1Mpx mAP (%) | 1Mpx FLOPs (G) | 1Mpx Latency (ms) |
-| :--- | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| RVT-B | Transformer + RNN | 18.5 | 47.2 ± 0.1 | 3.5 | 12.5 ± 0.3 | 47.4 ± 0.1 | 10.3 | 14.7 ± 0.4 |
-| Lightweight RVT | CNN + RNN | 4.8 | 44.0 ± 0.1 | 1.4 | 7.5 ± 0.1 | 43.6 ± 0.2 | 4.1 | 8.2 ± 0.2 |
-| **ReDy<sup>RVT</sup>-20%** | Transformer + RNN | 18.9 | **47.0 ± 0.1** | **2.1 (↓40%)** | **8.5 ± 0.1 (↓32%)** | **47.2 ± 0.2** | **6.1 (↓41%)** | **9.6 ± 0.2 (↓35%)** |
-| **ReDy<sup>RVT</sup>-33%** | Transformer + RNN | 18.9 | 47.1 ± 0.2 | 2.5 (↓29%) | 9.5 ± 0.1 (↓24%) | 47.3 ± 0.2 | 7.5 (↓27%) | 10.9 ± 0.2 (↓26%) |
-| **ReDy<sup>RVT</sup>-50%** | Transformer + RNN | 18.9 | 47.4 ± 0.2 | 3.1 (↓11%) | 10.1 ± 0.1 (↓19%) | 47.6 ± 0.2 | 9.2 (↓11%) | 11.8 ± 0.1 (↓20%) |
-| SAST-CB | Transformer + RNN | 18.9 | 48.2 ± 0.2 | 2.4 | 26.8 ± 0.3 | 48.7 ± 0.3 | 6.4 | 28.4 ± 0.2 |
-| **ReDy<sup>SAST-CB</sup>-20%** | Transformer + RNN | 19.3 | **48.0 ± 0.3** | **1.9 (↓21%)** | **12.8 ± 0.3 (↓52%)** | **48.4 ± 0.1** | **5.4 (↓16%)** | **14.3 ± 0.2 (↓50%)** |
-| SMamba | Mamba + RNN | 16.7 | 50.4 ± 0.2 | 2.4 | 41.7 ± 0.3 | 49.3 ± 0.3 | 7.4 | 45.2 ± 0.4 |
-| **ReDy<sup>SMamba</sup>-20%** | Mamba + RNN | 17.1 | **50.2 ± 0.3** | **1.9 (↓21%)** | **18.7 ± 0.2 (↓55%)** | **49.1 ± 0.3** | **5.6 (↓24%)** | **19.3 ± 0.2 (↓57%)** |
-| EvRT-DETR-T | Transformer + RNN | 34.4 | 51.6 ± 0.3 | 15.2 | 13.7 ± 0.2 | 49.5 ± 0.3 | 43.2 | 16.8 ± 0.2 |
-| **ReDy<sup>EvRT-DETR</sup>-20%** | Transformer + RNN | 37.4 | **51.3 ± 0.2** | **5.1 (↓66%)** | **9.6 ± 0.3 (↓30%)** | **49.3 ± 0.3** | **14.8 (↓66%)** | **12.1 ± 0.2 (↓28%)** |
+<table>
+  <thead>
+    <tr>
+      <th rowspan="2" align="left">Method</th>
+      <th rowspan="2" align="center">Params<br>(M)</th>
+      <th colspan="3" align="center">Gen1</th>
+      <th colspan="3" align="center">1Mpx</th>
+    </tr>
+    <tr>
+      <th align="center">mAP (%)</th>
+      <th align="center">FLOPs (G)</th>
+      <th align="center">Latency (ms)</th>
+      <th align="center">mAP (%)</th>
+      <th align="center">FLOPs (G)</th>
+      <th align="center">Latency (ms)</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td align="left">RVT-B</td>
+      <td align="center">18.5</td>
+      <td align="center">47.2<sub>±0.1</sub></td>
+      <td align="center">3.5</td>
+      <td align="center">12.5<sub>±0.3</sub></td>
+      <td align="center">47.4<sub>±0.1</sub></td>
+      <td align="center">10.3</td>
+      <td align="center">14.7<sub>±0.4</sub></td>
+    </tr>
+    <tr>
+      <td align="left">Lightweight RVT</td>
+      <td align="center">4.8</td>
+      <td align="center">44.0<sub>±0.1</sub></td>
+      <td align="center">1.4</td>
+      <td align="center">7.5<sub>±0.1</sub></td>
+      <td align="center">43.6<sub>±0.2</sub></td>
+      <td align="center">4.1</td>
+      <td align="center">8.2<sub>±0.2</sub></td>
+    </tr>
+    <tr>
+      <td align="left"><b>ReDy<sup>RVT</sup>-20%</b></td>
+      <td align="center">18.9</td>
+      <td align="center"><b>47.0</b><sub>±0.1</sub></td>
+      <td align="center"><b>2.1</b> <sub>(↓40%)</sub></td>
+      <td align="center"><b>8.5</b><sub>±0.1</sub> <sub>(↓32%)</sub></td>
+      <td align="center"><b>47.2</b><sub>±0.2</sub></td>
+      <td align="center"><b>6.1</b> <sub>(↓41%)</sub></td>
+      <td align="center"><b>9.6</b><sub>±0.2</sub> <sub>(↓35%)</sub></td>
+    </tr>
+    <tr>
+      <td align="left"><b>ReDy<sup>RVT</sup>-33%</b></td>
+      <td align="center">18.9</td>
+      <td align="center">47.1<sub>±0.2</sub></td>
+      <td align="center">2.5 <sub>(↓29%)</sub></td>
+      <td align="center">9.5<sub>±0.1</sub> <sub>(↓24%)</sub></td>
+      <td align="center">47.3<sub>±0.2</sub></td>
+      <td align="center">7.5 <sub>(↓27%)</sub></td>
+      <td align="center">10.9<sub>±0.2</sub> <sub>(↓26%)</sub></td>
+    </tr>
+    <tr>
+      <td align="left"><b>ReDy<sup>RVT</sup>-50%</b></td>
+      <td align="center">18.9</td>
+      <td align="center">47.4<sub>±0.2</sub></td>
+      <td align="center">3.1 <sub>(↓11%)</sub></td>
+      <td align="center">10.1<sub>±0.1</sub> <sub>(↓19%)</sub></td>
+      <td align="center">47.6<sub>±0.2</sub></td>
+      <td align="center">9.2 <sub>(↓11%)</sub></td>
+      <td align="center">11.8<sub>±0.1</sub> <sub>(↓20%)</sub></td>
+    </tr>
+    <tr>
+      <td align="left">SAST-CB</td>
+      <td align="center">18.9</td>
+      <td align="center">48.2<sub>±0.2</sub></td>
+      <td align="center">2.4</td>
+      <td align="center">26.8<sub>±0.3</sub></td>
+      <td align="center">48.7<sub>±0.3</sub></td>
+      <td align="center">6.4</td>
+      <td align="center">28.4<sub>±0.2</sub></td>
+    </tr>
+    <tr>
+      <td align="left"><b>ReDy<sup>SAST-CB</sup>-20%</b></td>
+      <td align="center">19.3</td>
+      <td align="center"><b>48.0</b><sub>±0.3</sub></td>
+      <td align="center"><b>1.9</b> <sub>(↓21%)</sub></td>
+      <td align="center"><b>12.8</b><sub>±0.3</sub> <sub>(↓52%)</sub></td>
+      <td align="center"><b>48.4</b><sub>±0.1</sub></td>
+      <td align="center"><b>5.4</b> <sub>(↓16%)</sub></td>
+      <td align="center"><b>14.3</b><sub>±0.2</sub> <sub>(↓50%)</sub></td>
+    </tr>
+    <tr>
+      <td align="left">SMamba</td>
+      <td align="center">16.7</td>
+      <td align="center">50.4<sub>±0.2</sub></td>
+      <td align="center">2.4</td>
+      <td align="center">41.7<sub>±0.3</sub></td>
+      <td align="center">49.3<sub>±0.3</sub></td>
+      <td align="center">7.4</td>
+      <td align="center">45.2<sub>±0.4</sub></td>
+    </tr>
+    <tr>
+      <td align="left"><b>ReDy<sup>SMamba</sup>-20%</b></td>
+      <td align="center">17.1</td>
+      <td align="center"><b>50.2</b><sub>±0.3</sub></td>
+      <td align="center"><b>1.9</b> <sub>(↓21%)</sub></td>
+      <td align="center"><b>18.7</b><sub>±0.2</sub> <sub>(↓55%)</sub></td>
+      <td align="center"><b>49.1</b><sub>±0.3</sub></td>
+      <td align="center"><b>5.6</b> <sub>(↓24%)</sub></td>
+      <td align="center"><b>19.3</b><sub>±0.2</sub> <sub>(↓57%)</sub></td>
+    </tr>
+    <tr>
+      <td align="left">EvRT-DETR-T</td>
+      <td align="center">34.4</td>
+      <td align="center">51.6<sub>±0.3</sub></td>
+      <td align="center">15.2</td>
+      <td align="center">13.7<sub>±0.2</sub></td>
+      <td align="center">49.5<sub>±0.3</sub></td>
+      <td align="center">43.2</td>
+      <td align="center">16.8<sub>±0.2</sub></td>
+    </tr>
+    <tr>
+      <td align="left"><b>ReDy<sup>EvRT-DETR</sup>-20%</b></td>
+      <td align="center">37.4</td>
+      <td align="center"><b>51.3</b><sub>±0.2</sub></td>
+      <td align="center"><b>5.1</b> <sub>(↓66%)</sub></td>
+      <td align="center"><b>9.6</b><sub>±0.3</sub> <sub>(↓30%)</sub></td>
+      <td align="center"><b>49.3</b><sub>±0.3</sub></td>
+      <td align="center"><b>14.8</b> <sub>(↓66%)</sub></td>
+      <td align="center"><b>12.1</b><sub>±0.2</sub> <sub>(↓28%)</sub></td>
+    </tr>
+  </tbody>
+</table>
 
-### eTraM Roadside Traffic Benchmark (Table 2, $\rho = 0.20$)
+### eTraM (20% Full Backbone Budget)
 
-| Method | mAP (%) | FLOPs (G) | Latency (ms) |
-| :--- | :---: | :---: | :---: |
-| RVT-B / **ReDy<sup>RVT</sup>** | 29.5 ± 0.2 / **29.4 ± 0.1** | 10.3 / **6.2** | 13.1 ± 0.4 / **9.4 ± 0.2** |
-| SAST-CB / **ReDy<sup>SAST</sup>** | 30.0 ± 0.2 / **29.7 ± 0.2** | 6.2 / **5.3** | 28.8 ± 0.3 / **15.6 ± 0.3** |
-| SMamba / **ReDy<sup>SMamba</sup>** | 32.6 ± 0.2 / **32.4 ± 0.2** | 6.6 / **5.4** | 32.1 ± 0.2 / **15.7 ± 0.2** |
+<table>
+  <thead>
+    <tr>
+      <th align="left">Method</th>
+      <th align="center">mAP (%)</th>
+      <th align="center">FLOPs (G)</th>
+      <th align="center">Latency (ms)</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td align="left">RVT-B</td>
+      <td align="center">29.5<sub>±0.2</sub></td>
+      <td align="center">10.3</td>
+      <td align="center">13.1<sub>±0.4</sub></td>
+    </tr>
+    <tr>
+      <td align="left"><b>ReDy<sup>RVT</sup></b></td>
+      <td align="center"><b>29.4</b><sub>±0.1</sub></td>
+      <td align="center"><b>6.2</b> <sub>(↓40%)</sub></td>
+      <td align="center"><b>9.4</b><sub>±0.2</sub> <sub>(↓28%)</sub></td>
+    </tr>
+    <tr>
+      <td align="left">SAST-CB</td>
+      <td align="center">30.0<sub>±0.2</sub></td>
+      <td align="center">6.2</td>
+      <td align="center">28.8<sub>±0.3</sub></td>
+    </tr>
+    <tr>
+      <td align="left"><b>ReDy<sup>SAST</sup></b></td>
+      <td align="center"><b>29.7</b><sub>±0.2</sub></td>
+      <td align="center"><b>5.3</b> <sub>(↓15%)</sub></td>
+      <td align="center"><b>15.6</b><sub>±0.3</sub> <sub>(↓46%)</sub></td>
+    </tr>
+    <tr>
+      <td align="left">SMamba</td>
+      <td align="center">32.6<sub>±0.2</sub></td>
+      <td align="center">6.6</td>
+      <td align="center">32.1<sub>±0.2</sub></td>
+    </tr>
+    <tr>
+      <td align="left"><b>ReDy<sup>SMamba</sup></b></td>
+      <td align="center"><b>32.4</b><sub>±0.2</sub></td>
+      <td align="center"><b>5.4</b> <sub>(↓18%)</sub></td>
+      <td align="center"><b>15.7</b><sub>±0.2</sub> <sub>(↓51%)</sub></td>
+    </tr>
+  </tbody>
+</table>
 
 ---
 
