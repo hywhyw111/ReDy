@@ -3,6 +3,7 @@
 # ReDy: Representation Dynamics-Guided Conditional Computation for Efficient Event-based Object Detection
 
 [![AAAI 2027](https://img.shields.io/badge/AAAI-2027-blue.svg)](https://aaai.org/)
+[![Technical Appendix](https://img.shields.io/badge/Technical%20Appendix-PDF-red.svg)](Appendix.pdf)
 [![PyTorch](https://img.shields.io/badge/PyTorch-2.0%2B-ee4c2c.svg)](https://pytorch.org/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 
@@ -12,6 +13,7 @@
 
 ## 📢 News
 - 🎉 **[2026.12.1]** Our paper **ReDy** has been accepted to **AAAI 2027**!
+- 📄 **[2026.12.5]** The full **Technical Appendix** (Appendices A–C: algorithms, motivating analysis protocols, architecture/training details, and extended ablations) is available in [Appendix.pdf](Appendix.pdf).
 
 ---
 
@@ -217,6 +219,7 @@ Recurrent event-based object detectors aggregate asynchronous event streams into
 
 ```text
 ReDy/
+├── Appendix.pdf                         # Technical Appendix (Appendices A–C)
 ├── redy/
 │   ├── allocator.py                     # ReDy allocator and baselines
 │   ├── distillation.py                  # Two-stage distillation
